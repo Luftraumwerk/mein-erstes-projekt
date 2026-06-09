@@ -6,10 +6,10 @@ Willkommen zu meinem ersten GitHub-Projekt!
 
 Dies ist ein einfaches Testprojekt um den GitHub-Workflow zu lernen.
 
-## Instalation
+## Installation
 
 1. Repository klonen
-2. Abhängigkeiten instalieren
+2. Abhängigkeiten installieren
 3. Projekt starten
 
 ## Lizenz
